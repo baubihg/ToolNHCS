@@ -1,23 +1,7 @@
 {
   "version": 1,
   "algorithm": "hmac-sha256",
-  "updated": "2026-11-29T16:01:03+00:00",
-  "entries": {
-    "ddcbf818e94837b8e7292c8f754c061c0c7a52c88db3de9384eb1208270ebef2": {
-      "name": "Nguyễn Văn A",
-      "active": false,
-      "expires": "2027-12-31"
-    },
-    "048e31ca10aba48404acd91d5167d51d04f187a56216d854909f578b31ca7d0a": {
-      "name": "Bùi Mạnh Tuấn",
-      "active": true,
-      "expires": "2030-12-31"
-    },
-    "d926f883ce022488145b5051bab9491775eceeb9fea9b281d3bd20257425c6b9": {
-      "name": "Nguyễn Thành Tuân",
-      "active": true,
-      "expires": "2030-12-31"
-    }
-  },
-  "signature": "0a5b65b2023717019c87257a29245696a4218fd9411cd3afa07f2bcdc96acc4e7a345707e66139c67fe7c3a00d39160904d8a86bbf39b12a50907b54da4c750f"
+  "entries": {},
+  "signature": "9627557febc29f0aa05a9e2b542cff32836870f9059452d55ef6adaaef6f38a552300b03bb1137dbbe943408d146a7c3dde22368afb61567a33ba5f10940bc0f",
+  "updated": "2026-11-29T16:06:15+00:00"
 }
