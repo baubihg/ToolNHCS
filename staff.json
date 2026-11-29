@@ -6,8 +6,13 @@
       "name": "Bùi Mạnh Tuấn",
       "active": true,
       "expires": "2030-12-31"
+    },
+    "ddcbf818e94837b8e7292c8f754c061c0c7a52c88db3de9384eb1208270ebef2": {
+      "name": "NV001",
+      "active": true,
+      "expires": "2030-12-31"
     }
   },
-  "signature": "54d311e54473368cfd8934ff236d9401a088a6c88de4698bd0da81b1a887b3832d5e11095e5fc67e11d5ad9549809ae4f39ffcdecfbc8e2589802ac3eedd6608",
-  "updated": "2026-11-29T16:23:52+00:00"
+  "signature": "95b8f516906428236258dc86e3d53ebea72022872e182c84b3cb8c58b46a7b31a12a0a2c5ec8557e8089d87d866c76052c11012caa40d4e4a9157bcf226f9706",
+  "updated": "2026-11-29T16:36:49+00:00"
 }
