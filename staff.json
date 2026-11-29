@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "algorithm": "hmac-sha256",
+  "updated": "2026-11-29T15:10:02+00:00",
+  "entries": {
+    "64f80b6a9eff755e486b50e8e5919920cc0f90d280569a876cfb6b8d58e9c7dc": {
+      "name": "Nguyễn Văn A",
+      "active": true,
+      "expires": "2027-12-31"
+    }
+  },
+  "signature": "5f4e3524958a2ee9f8f781a694e385e0351c0bf6b023dc6547acc583edfa69b1ac79a567d5ab7ab4d63d6d6dd426251e7310eb521f34de6529b1bf04b2588601"
+}
