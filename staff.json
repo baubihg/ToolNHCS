@@ -1,7 +1,13 @@
 {
   "version": 1,
   "algorithm": "hmac-sha256",
-  "entries": {},
-  "signature": "5c7e37e654744a10e0681f002f6b113f3107cc2b6033b2b0f8b6162b8b8f7d4efd336c8ff47951d0bd83bd6d2d9a06fed7fe33f7a7417f28b7ac8cdf3031b60f",
-  "updated": "2026-11-29T16:13:35+00:00"
+  "entries": {
+    "2d39a249c26352932c7f5d66f881a3b3273ef49e634bbad90e159cd68eb91c6f": {
+      "name": "văn a",
+      "active": true,
+      "expires": "2030-12-31"
+    }
+  },
+  "signature": "45e90efc7bf734a84f41fc5a6675f70e01f79c6f2cd90e3ffe386fdb185318915aac795055b5b6d202b84e686bf16edf8510a82ca2a9208b8722dcacc90fe602",
+  "updated": "2026-11-29T16:13:58+00:00"
 }
