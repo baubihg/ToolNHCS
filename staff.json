@@ -1,7 +1,13 @@
 {
   "version": 1,
   "algorithm": "hmac-sha256",
-  "entries": {},
-  "signature": "b25fffcc06df795d00da236081f906248e147807e33620dc7580cbf3f22384baf31daf30d2442f0851a7736b61bbd9818aeb9b610ac9d3bd1b555dd1c56a8e04",
-  "updated": "2026-11-29T16:20:15+00:00"
+  "entries": {
+    "6cdff150b5753328248eae4d5723f325e8c848460b27c26b369438a97d41b1e1": {
+      "name": "Bbb",
+      "active": true,
+      "expires": "2030-12-31"
+    }
+  },
+  "signature": "f16d20eba3aeb7eca3afa81974be5f3ea47d96dde1b0194ea2ca4952a5a5d5a2c25472b930e7a271699a2089e57b4f637541337ae052834c47e7d0a98d042602",
+  "updated": "2026-11-29T16:20:26+00:00"
 }
