@@ -1,7 +1,13 @@
 {
   "version": 1,
   "algorithm": "hmac-sha256",
-  "entries": {},
-  "signature": "4089efb9d633072521378e586f88ede44eed513f153dd75aae5b0522b213179d1a397298cb7e983d08d5dc80bc79cb5c28ff8ccec9d55085ffe2f3d704dc3208",
-  "updated": "2026-11-29T16:07:09+00:00"
+  "entries": {
+    "2073c9d2f2490f5b5793b306c8f0954d00d9ded58393c200a7df18715c6f8b7b": {
+      "name": "AAA",
+      "active": true,
+      "expires": "2030-12-31"
+    }
+  },
+  "signature": "a0d2260bb57bff4271b5d896309c09fb88287a44acc3c52c9011f97d6fbc3d60518d45f7770c8ef02325858acf806e3646d67e2c1d5d4f461478c50ec81ae70e",
+  "updated": "2026-11-29T16:07:23+00:00"
 }
