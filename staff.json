@@ -6,8 +6,13 @@
       "name": "văn a",
       "active": true,
       "expires": "2030-12-31"
+    },
+    "6cdff150b5753328248eae4d5723f325e8c848460b27c26b369438a97d41b1e1": {
+      "name": "Bùi Mạnh Tuấn",
+      "active": true,
+      "expires": "2030-12-31"
     }
   },
-  "signature": "45e90efc7bf734a84f41fc5a6675f70e01f79c6f2cd90e3ffe386fdb185318915aac795055b5b6d202b84e686bf16edf8510a82ca2a9208b8722dcacc90fe602",
-  "updated": "2026-11-29T16:13:58+00:00"
+  "signature": "309e8f9b0465dc533427f1ad5b0b7c24fd165624546cc43b6ef24b23f71d67e5e7a19567c02b61580e275ee88ba77a4773b1fa3986ea40f401b3f66acf4bd90c",
+  "updated": "2026-11-29T16:17:24+00:00"
 }
