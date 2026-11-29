@@ -1,13 +1,7 @@
 {
   "version": 1,
   "algorithm": "hmac-sha256",
-  "entries": {
-    "6cdff150b5753328248eae4d5723f325e8c848460b27c26b369438a97d41b1e1": {
-      "name": "Bùi Mạnh Tuấn",
-      "active": true,
-      "expires": "2030-12-31"
-    }
-  },
-  "signature": "ba0bd7242b512a15ce962ea1dd5b56a24a7ddca6f9dcdba5147b7b6fbc1085c4a927e5448e470bc4a111933773dcd60b801faff45e3591761d557d4faaa36809",
-  "updated": "2026-11-29T16:10:33+00:00"
+  "entries": {},
+  "signature": "5c7e37e654744a10e0681f002f6b113f3107cc2b6033b2b0f8b6162b8b8f7d4efd336c8ff47951d0bd83bd6d2d9a06fed7fe33f7a7417f28b7ac8cdf3031b60f",
+  "updated": "2026-11-29T16:13:35+00:00"
 }
