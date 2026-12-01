@@ -1,18 +1,26 @@
 {
   "version": 1,
   "algorithm": "hmac-sha256",
-  "entries": {
-    "6cdff150b5753328248eae4d5723f325e8c848460b27c26b369438a97d41b1e1": {
-      "name": "Bùi Mạnh Tuấn",
-      "active": true,
-      "expires": "2030-12-31"
-    },
-    "ddcbf818e94837b8e7292c8f754c061c0c7a52c88db3de9384eb1208270ebef2": {
-      "name": "NV001",
-      "active": true,
-      "expires": "2030-12-31"
-    }
-  },
   "signature": "95b8f516906428236258dc86e3d53ebea72022872e182c84b3cb8c58b46a7b31a12a0a2c5ec8557e8089d87d866c76052c11012caa40d4e4a9157bcf226f9706",
-  "updated": "2026-11-29T16:36:49+00:00"
+  "updated": "2026-11-29T16:36:49+00:00",
+  "schema_version": 2,
+  "list_version": 2,
+  "updated_at": "2026-12-01T13:32:37+00:00",
+  "staff": [
+    {
+      "code": "Bùi Mạnh Tuấn",
+      "name": "Bùi Mạnh Tuấn",
+      "status": "active"
+    },
+    {
+      "code": "NV001",
+      "name": "NV001",
+      "status": "active"
+    },
+    {
+      "code": "20239",
+      "name": "Nguyễn Thành Tuân",
+      "status": "active"
+    }
+  ]
 }
