@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "list_version": 3,
-  "updated_at": "2026-12-07T03:45:40Z",
+  "list_version": 4,
+  "updated_at": "2026-12-07T03:51:09Z",
   "staff": [
     {
       "code": "NV001",
@@ -12,7 +12,12 @@
       "code": "20238",
       "name": "Bùi Mạnh Tuấn",
       "status": "active"
+    },
+    {
+      "code": "20239",
+      "name": "Nguyễn Thành Tuân",
+      "status": "active"
     }
   ],
-  "signature": "c63ef1075239c57eb3660a722284b3f2287ef3e33a8ddaa1fae9825616ca106d8adc1bc16a9bcb9f2329d0549c4610c95f63a17c49486f17c23e7d6465143a06"
+  "signature": "2bf82597a10d53fcebed8fca2ae296ec62773599af14ec509a518b201519ffae5062cc97283a19703bb05b220fc74b7388bf354e591337bff85b21c8a6d8c804"
 }
