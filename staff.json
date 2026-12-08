@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "list_version": 5,
-  "updated_at": "2026-12-08T01:03:39Z",
+  "list_version": 6,
+  "updated_at": "2026-12-08T01:03:49Z",
   "staff": [
     {
       "code": "NV001",
@@ -22,7 +22,12 @@
       "code": "20246",
       "name": "Nguyễn Thị Mai Anh",
       "status": "active"
+    },
+    {
+      "code": "20042",
+      "name": "Nguyễn Tiến Nhạc",
+      "status": "active"
     }
   ],
-  "signature": "691a393a9ef78a7f1da2485ba9dc95273f48107db08013a5ceb414dfda8a69c98171258664a7a6917a6ea4897caee71f5feb3de9f5f32b7d6aed791e81a96c0b"
+  "signature": "f6c23bd73d6e78d982391a19d932fd1c271206c58838eb5bc162ae0c317de88c8a6347f6ccfb700cbdadd41751f4b75c5ee65320b9ac30302f95d8757afd6703"
 }
