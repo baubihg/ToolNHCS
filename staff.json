@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "list_version": 6,
-  "updated_at": "2026-12-08T01:03:49Z",
+  "list_version": 7,
+  "updated_at": "2026-12-08T01:03:56Z",
   "staff": [
     {
       "code": "NV001",
       "name": "Nguyễn Văn A",
-      "status": "active"
+      "status": "disabled"
     },
     {
       "code": "20238",
@@ -29,5 +29,5 @@
       "status": "active"
     }
   ],
-  "signature": "f6c23bd73d6e78d982391a19d932fd1c271206c58838eb5bc162ae0c317de88c8a6347f6ccfb700cbdadd41751f4b75c5ee65320b9ac30302f95d8757afd6703"
+  "signature": "7c63728cc9d334073940b4ab8aa0932370693df780fb35eb498e8544c25c8b59195557f6bcf1d62d4833b70017dfcd90199b5aa6ff5a6782847ad03cde878c07"
 }
