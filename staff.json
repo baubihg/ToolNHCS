@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "list_version": 7,
-  "updated_at": "2026-12-08T01:03:56Z",
+  "list_version": 8,
+  "updated_at": "2026-12-15T03:06:35Z",
   "staff": [
     {
       "code": "NV001",
@@ -27,7 +27,12 @@
       "code": "20042",
       "name": "Nguyễn Tiến Nhạc",
       "status": "active"
+    },
+    {
+      "code": "20226",
+      "name": "Hoàng Văn Hường",
+      "status": "active"
     }
   ],
-  "signature": "7c63728cc9d334073940b4ab8aa0932370693df780fb35eb498e8544c25c8b59195557f6bcf1d62d4833b70017dfcd90199b5aa6ff5a6782847ad03cde878c07"
+  "signature": "466c093df8dc83b94d15502b3a7bfae46dfd8d438408916f69dee01eee89323f5829e4cbd97ed665daeb69e9f092dcc5bafae6d595f3e8ec6f2a810042dd7405"
 }
